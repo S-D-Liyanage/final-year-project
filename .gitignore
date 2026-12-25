@@ -1,0 +1,26 @@
+# Python environments and generated files
+**/.venv/
+**/venv/
+**/tf-env/
+**/envs/
+**/__pycache__/
+*.py[cod]
+
+# FER-2013 data copies and generated datasets
+**/fer2013.csv
+**/fer_data.bson
+**/*.npy
+
+# Saved model/checkpoint artifacts
+**/*.h5
+**/*.keras
+**/*.ckpt
+**/*.ckpt.*
+**/*_model_full.bson
+**/*_weights.bson
+**/*_biases.bson
+
+# Large installers and local OS/editor files
+**/*.deb
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+# FER-2013 Julia-vs-Python thesis — Python dependencies
+# Pinned so any machine reproduces the same environment.
+
+tensorflow[and-cuda]==2.15.1
+numpy==1.26.4
+pandas==2.1.4
+scikit-learn==1.4.0
+matplotlib==3.8.2
+psutil==5.9.7

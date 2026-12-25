@@ -1,0 +1,23 @@
+=== JULIA FINAL MODEL ARCHITECTURE (v10, thesis-aligned) ===
+Total layers     : 12
+Total parameters : 1274631
+Optimizer        : Adam
+LR               : 0.001 (constant)
+Batch size       : 64
+Augmentation     : flip + shift
+Matches thesis   : YES (Table 3)
+
+Chain(
+  Conv((3, 3), 1 => 32, relu, pad=1),   # 320 parameters
+  MaxPool((2, 2)),
+  Conv((3, 3), 32 => 64, relu, pad=1),  # 18_496 parameters
+  MaxPool((2, 2)),
+  Conv((3, 3), 64 => 128, relu, pad=1),  # 73_856 parameters
+  BatchNorm(128),                       # 256 parameters, plus 256
+  MaxPool((2, 2)),
+  Flux.flatten,
+  Dense(4608 => 256, relu),             # 1_179_904 parameters
+  Dropout(0.5),
+  Dense(256 => 7),                      # 1_799 parameters
+)         # Total: 12 trainable arrays, 1_274_631 parameters,
+          # plus 2 non-trainable, 256 parameters, summarysize 2.672 KiB.

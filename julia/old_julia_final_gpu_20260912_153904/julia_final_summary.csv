@@ -1,0 +1,31 @@
+metric,value
+language,Julia (Flux.jl)
+device,GPU
+gpu_name,NVIDIA GeForce MX230
+compute_cap,6.1 (Pascal)
+cuda_runtime,12.9.0
+cuda_driver,13.0.0
+julia_version,1.12.7
+cuda_jl_version,5.8.5
+flux_version,0.16.11
+learning_rate,0.001
+lr_schedule,cosine (50 epochs)
+batch_size,32
+epochs,50
+actual_epochs,50
+optimizer,AdamW
+weight_decay,0.0001
+train_images,28709
+val_images,3589
+test_images,3589
+best_epoch,49
+best_val_accuracy,56.28
+best_val_loss,1.1888
+test_accuracy,55.67
+test_loss,1.17
+total_train_time_min,32.34
+avg_epoch_time_s,36.22
+inference_ms_per_image,0.43
+total_parameters,1274631
+peak_gpu_memory_mib,931.4
+augmentation,flip + shift±4 + cutout

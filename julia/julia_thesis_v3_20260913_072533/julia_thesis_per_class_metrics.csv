@@ -1,0 +1,8 @@
+emotion,precision,recall,f1_score
+Angry,47.0,38.29,42.2
+Disgust,81.82,16.36,27.27
+Fear,43.24,30.87,36.02
+Happy,75.92,82.14,78.91
+Sad,39.57,56.23,46.45
+Surprise,78.98,66.83,72.4
+Neutral,54.59,57.03,55.78

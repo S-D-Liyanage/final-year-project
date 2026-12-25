@@ -1,0 +1,1 @@
+{"julia":"1.10.12","cudnn":"91000","device":"GPU","platform":"Linux-x86_64-linux-gnu","flux":"0.16.12","lang":"Julia","gpu_name":"NVIDIA GeForce MX230","cuda":"5.8.5","blas_threads":4}

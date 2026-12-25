@@ -1,0 +1,20 @@
+metric,value
+language,Python (TensorFlow)
+device,GPU
+gpu_name,NVIDIA GeForce MX230
+learning_rate,0.001
+lr_schedule,cosine (1e-3 → 1e-5)
+batch_size,64
+epochs_set,50
+actual_epochs,50
+train_images,28709
+val_images,3589
+test_images,3589
+best_epoch,36
+best_val_accuracy,58.12
+test_accuracy,60.91
+test_loss,1.0759
+total_train_time_min,12.41
+avg_epoch_time_s,14.88
+inference_ms_per_image,0.24
+total_parameters,1274887

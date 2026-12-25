@@ -1,0 +1,10 @@
+{
+  "lang": "Python",
+  "device": "GPU",
+  "gpu_name": "/physical_device:GPU:0",
+  "python": "3.10.12",
+  "tensorflow": "2.15.1",
+  "cuda": "12.2",
+  "cudnn": "8",
+  "platform": "Linux-7.2.3-zen1-3-zen-x86_64-with-glibc2.35"
+}
